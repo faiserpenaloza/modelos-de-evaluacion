@@ -1,7 +1,7 @@
 # STATUS.md — Estado del proyecto
 
 ## Última actualización
-2026-07-28
+2026-07-30
 
 ## Etapa actual
 Etapa 6 completada (desarrollo de todos los módulos/páginas). Pendiente etapa 7 (optimización), 8 (pruebas), 9 (publicación en GitHub Pages) y 10 (integración en Google Sites) — ver CLAUDE.md sección 4.
@@ -18,13 +18,16 @@ Etapa 6 completada (desarrollo de todos los módulos/páginas). Pendiente etapa 
 - [x] `pages/comparativo.html` — cuadro comparativo (Tabla 15) en cards + callout de selección del modelo LORI
 - [x] `pages/conclusiones.html` — conclusiones en 4 bloques temáticos + referencias APA con acordeón "Ver todas las referencias"
 - [x] Verificación estática: servidor local (200 OK en todos los archivos), IDs únicos y referencias `aria-controls`/`aria-labelledby` consistentes en las 6 páginas, sintaxis JS válida (`node --check`), etiquetas `<div>` balanceadas
+- [x] Header institucional: se reemplazó el bloque de texto "Evaluación de RED" del `nav-brand` (las 6 páginas) por el logo oficial de la Universidad de Santander, recortado y con fondo transparentado a partir de `docs/logo_universidad_de_santander.png` (se excluyó el sello "Campus Virtual UDES" del recorte, quedando solo escudo + "Universidad de Santander UDES")
+- [x] Fotos de los tres autores en la sección "Autores del proyecto" de `index.html`: se sustituyeron los avatares de iniciales por las fotos reales provistas en `docs/` (una por autor), recortadas a medio cuerpo/rostro centrado y mostradas en círculos ampliados (140px, antes 64px) con borde y sombra
 
 ## Pendientes de contenido (datos que NO están en el PDF o no se pudieron extraer)
-- [ ] **Capturas de pantalla de los RED**: el PDF contiene capturas embebidas como imágenes rasterizadas dentro de las Tablas 1 y 2, pero el entorno de desarrollo no cuenta con la herramienta `pdftoppm`/poppler necesaria para extraer imágenes del PDF. Se dejó un placeholder visible (`[Pendiente: captura de pantalla no disponible...]`) en la pestaña "Captura de pantalla" de cada RED en `pages/recursos.html`. **Acción recomendada:** exportar manualmente esas dos capturas desde el PDF (o recortar pantallazos nuevos de los RED) y colocarlas en `assets/images/`, luego reemplazar los placeholders.
+- [x] **Captura de pantalla de Liveworksheets (resuelto, 2026-07-30):** el usuario proporcionó `docs/RED Liveworksheets.png` (captura válida de la ficha "I like to eat"). Se optimizó y copió a `assets/images/captura-liveworksheets.png`, y se reemplazó el placeholder de la pestaña "Captura de pantalla" en `pages/recursos.html` por un `<figure>` con la imagen real y su pie de foto.
+- [x] **Captura de pantalla de Kahoot (resuelto, 2026-07-30):** el archivo `docs/RED Kahoot.png` original estaba corrupto (737×36 px, en negro); el usuario lo reemplazó por una captura válida del kahoot "Visiting Sophia's cousins" (630×318 px). Se optimizó y copió a `assets/images/captura-kahoot.png`, y se reemplazó el placeholder de la pestaña "Captura de pantalla" de Kahoot en `pages/recursos.html` por un `<figure>` con la imagen real y su pie de foto.
 - [ ] Ningún otro dato falta: las URLs de los RED (Liveworksheets y Kahoot) y sus repositorios sí aparecen completas y reales en el PDF (a diferencia de lo que suponía una versión anterior de este documento, que asumía placeholders `XXXX`).
 
 ## Pendientes técnicos
-- [ ] Optimización de imágenes (aplica una vez se incorporen las capturas reales de los RED)
+- [x] Optimización de imágenes de las capturas de los RED (`assets/images/captura-liveworksheets.png`, `assets/images/captura-kahoot.png`, ambas re-comprimidas con `optimize=True` al copiarlas desde `docs/`)
 - [ ] Minificación/empaquetado opcional de CSS y JS antes de publicar (actualmente sin build step, por diseño — HTML/CSS/JS vanilla)
 - [ ] Pruebas manuales en navegador real (Chrome/Firefox/Safari/Edge) y en dispositivos móviles/tablet: no fue posible ejecutar una verificación visual en navegador dentro de este entorno de desarrollo (no hay `chromium-cli` ni Playwright instalado, y no se instaló para no introducir dependencias no solicitadas). Se verificó en su lugar, de forma estática: todos los archivos responden 200 vía servidor local, IDs y referencias ARIA consistentes, JS sin errores de sintaxis, y `<div>` balanceados en las 6 páginas.
 - [ ] Auditoría de accesibilidad con lector de pantalla real (NVDA/VoiceOver) y navegación 100% por teclado en un navegador real
@@ -36,6 +39,7 @@ Etapa 6 completada (desarrollo de todos los módulos/páginas). Pendiente etapa 
 - Paleta institucional azul (`--color-primary-*`) con acento teal (`--color-accent-*`), tipografía de sistema (sin dependencias externas de fuentes) para mantener el sitio 100% autocontenido.
 - El texto de introducción/objetivos en `index.html` es una reorganización en bloques cortos y en formato de lista del mismo contenido de la Introducción del PDF (ninguna cifra, criterio o afirmación nueva fue añadida).
 - Las rúbricas (1–5) de `pages/evaluacion.html` se representaron como barras de progreso con el puntaje textual junto a cada nota, en vez de tablas planas, según lo pedido en CLAUDE.md sección 5.
+- **Imágenes institucionales y de autores (2026-07-30):** el logo de la Universidad de Santander y las tres fotos de los autores fueron entregados directamente por el propietario del proyecto en `docs/` (no provienen del PDF del entregable). Esto no infringe la regla de fidelidad exclusiva al PDF (CLAUDE.md sección 2/5), ya que esa regla aplica al **contenido académico** (datos, criterios, cifras, escalas); el logo y las fotos son material de identificación institucional/personal, no contenido evaluativo. Los archivos procesados (recortados/optimizados con Pillow) se guardaron en `assets/logos/logo-udes-header.png`, `assets/logos/logo-udes-full.png` y `assets/images/autor-*.jpg`; los originales sin procesar quedan intactos en `docs/`.
 - **Referencias duplicadas (revisado, 2026-07-28):** se quitaron del HTML público las etiquetas "Entrada repetida en el documento fuente" (eran una nota de control de calidad interna, no contenido para el usuario final — mismo criterio aplicado a las notas de fidelidad de `evaluacion.html`). Boehm (1978) y McCall et al. (1977) aparecían dos veces en el PDF con autor/año/título idénticos (variación mínima de nombre de editorial); al no aportar información nueva, se eliminó la segunda ocurrencia de cada una y el listado de "Referencias" quedó en 12 en vez de 14. Galvis (2000) también aparece dos veces, pero con **títulos distintos** ("Diseño de ambientes de aprendizaje apoyados en TIC..." vs "Modelos de evaluación de recursos educativos digitales"), por lo que podrían ser dos obras reales del mismo autor y año — se conservaron ambas entradas sin fusionarlas ni marcarlas, como dos referencias más de la lista.
 
 ## Correcciones técnicas aplicadas

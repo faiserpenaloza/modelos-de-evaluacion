@@ -49,24 +49,12 @@
   white-space: nowrap;
 }
 
-.nav-brand .brand-mark {
-  width: 36px;
-  height: 36px;
-  border-radius: var(--radius-sm);
-  background: linear-gradient(135deg, var(--color-primary-600), var(--color-accent-600));
+.nav-brand .brand-logo {
+  height: calc(var(--nav-height) - 20px);
+  max-height: 48px;
+  width: auto;
   flex-shrink: 0;
-}
-
-.nav-brand .brand-text {
-  display: flex;
-  flex-direction: column;
-  line-height: 1.15;
-}
-
-.nav-brand .brand-text small {
-  font-weight: 500;
-  color: var(--color-ink-500);
-  font-size: var(--fs-xs);
+  display: block;
 }
 
 .nav-toggle {
