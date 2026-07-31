@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aplicación de los Modelos | Evaluación de RED</title>
+  <meta
+    name="description"
+    content="Aplicación de los modelos CODA, LORI y BOEHM a los recursos Liveworksheets y Kahoot: criterios, puntuaciones y conclusiones de cada evaluación."
+  />
+  <link rel="stylesheet" href="../css/reset.css" />
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/layout.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a class="nav-brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">
+          Evaluación de RED
+          <small>Universidad de Santander</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú de navegación">
+        <span class="bar"></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links" data-nav-links role="list">
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="recursos.html">Recursos</a></li>
+        <li><a href="modelos.html">Modelos</a></li>
+        <li><a href="evaluacion.html">Evaluación</a></li>
+        <li><a href="comparativo.html">Comparativo</a></li>
+        <li><a href="conclusiones.html">Conclusiones</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Ruta de navegación">
+          <a href="../index.html">Inicio</a>
+          <span class="sep">/</span>
+          <span aria-current="page">Aplicación de los modelos</span>
+        </nav>
+        <span class="eyebrow hero-eyebrow">Evaluación aplicada</span>
+        <h1>Aplicación de CODA, LORI y BOEHM</h1>
+        <p>
+          Cada modelo se aplicó a Liveworksheets y a Kahoot mediante una rúbrica de criterios valorados en una
+          escala de 1 a 5. Selecciona un recurso y luego un modelo para ver los criterios, la puntuación final y
+          las conclusiones de cada evaluación.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Aplicación de los modelos por recurso">
+      <div class="container">
+        <div role="tablist" aria-label="Recurso educativo digital" data-reveal>
+          <div class="tabs-list" data-variant="pill">
+            <button class="tab" role="tab" id="red-tab-lw" aria-controls="red-panel-lw" aria-selected="true">Liveworksheets</button>
+            <button class="tab" role="tab" id="red-tab-kh" aria-controls="red-panel-kh" aria-selected="false" tabindex="-1">Kahoot</button>
+          </div>
+
+          <!-- ===================== LIVEWORKSHEETS ===================== -->
+          <div class="tab-panel" id="red-panel-lw" role="tabpanel" aria-labelledby="red-tab-lw">
+
+            <div class="eval-resource-summary">
+              <h2>I like to eat. Liveworksheets</h2>
+              <dl>
+                <div>
+                  <dt>Grado de aplicación</dt>
+                  <dd>Séptimo grado</dd>
+                </div>
+                <div>
+                  <dt>Área de conocimiento</dt>
+                  <dd>Inglés</dd>
+                </div>
+                <div style="grid-column: 1 / -1;">
+                  <dt>Objetivos de aprendizaje</dt>
+                  <dd>
+                    Favorecer la práctica autónoma de estructuras gramaticales; desarrollar comprensión lectora
+                    mediante ejercicios interactivos; promover la autoevaluación y retroalimentación inmediata.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Repositorio</dt>
+                  <dd><a href="https://procomun.intef.es/searchfull/I%20like%20to%20eat?f%5B0%5D=knowledgearea_keyword%3ALenguas%20Extranjeras" target="_blank" rel="noopener noreferrer">Procomún &#8599;</a></dd>
+                </div>
+                <div>
+                  <dt>URL del RED</dt>
+                  <dd><a href="https://procomun.intef.es/ode/view/es_2025051662_9232105" target="_blank" rel="noopener noreferrer">procomun.intef.es &#8599;</a></dd>
+                </div>
+              </dl>
+            </div>
+
+            <div role="tablist" aria-label="Modelo aplicado a Liveworksheets">
+              <div class="tabs-list">
+                <button class="tab" role="tab" id="lw-model-tab-coda" aria-controls="lw-model-panel-coda" aria-selected="true">CODA</button>
+                <button class="tab" role="tab" id="lw-model-tab-lori" aria-controls="lw-model-panel-lori" aria-selected="false" tabindex="-1">LORI</button>
+                <button class="tab" role="tab" id="lw-model-tab-boehm" aria-controls="lw-model-panel-boehm" aria-selected="false" tabindex="-1">BOEHM</button>
+              </div>
+
+              <!-- LW / CODA -->
+              <div class="tab-panel" id="lw-model-panel-coda" role="tabpanel" aria-labelledby="lw-model-tab-coda">
+                <div class="model-intro">
+                  <strong>CODA</strong> evalúa la calidad de los objetos de aprendizaje desde un enfoque pedagógico y
+                  práctico, considerando contenidos, didáctica, accesibilidad, interactividad y motivación. Su
+                  instrumento es una lista de verificación con escala de valoración.
+                </div>
+
+                <div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>1. Objetivos y coherencia didáctica</h4><span class="score-value">5/5</span></div>
+                    <div class="score-bar"><span style="width:100%"></span></div>
+                    <p class="score-note">Las actividades permiten ajustarse a objetivos variados según diseño docente. Presenta coherencia con propósitos de aprendizaje específicos.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>2. Calidad de los contenidos</h4><span class="score-value">4/5</span></div>
+                    <div class="score-bar"><span style="width:80%"></span></div>
+                    <p class="score-note">Buen nivel de claridad y estructura en los contenidos. Puede contener errores si es creado por usuarios sin validación previa.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>3. Capacidad de generar reflexión, crítica e innovación</h4><span class="score-value">4/5</span></div>
+                    <div class="score-bar"><span style="width:80%"></span></div>
+                    <p class="score-note">Aunque fomenta el aprendizaje activo, no propicia reflexiones profundas por sí solo. Depende del uso didáctico.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>4. Interactividad y adaptabilidad</h4><span class="score-value">4/5</span></div>
+                    <div class="score-bar"><span style="width:80%"></span></div>
+                    <p class="score-note">Alta interactividad; la adaptabilidad depende del docente, no hay personalización automática del aprendizaje.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>5. Motivación</h4><span class="score-value">5/5</span></div>
+                    <div class="score-bar"><span style="width:100%"></span></div>
+                    <p class="score-note">Muy motivador gracias a su diseño lúdico y atractivo. Estimula el interés y la participación.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>6. Formato y diseño</h4><span class="score-value">5/5</span></div>
+                    <div class="score-bar"><span style="width:100%"></span></div>
+                    <p class="score-note">Interfaz clara, moderna y visualmente atractiva. Se adapta bien a distintos dispositivos.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>7. Usabilidad</h4><span class="score-value">5/5</span></div>
+                    <div class="score-bar"><span style="width:100%"></span></div>
+                    <p class="score-note">Plataforma intuitiva, con tutoriales y recursos de apoyo adecuados. Fácil de implementar.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>8. Accesibilidad</h4><span class="score-value">3/5</span></div>
+                    <div class="score-bar"><span style="width:60%"></span></div>
+                    <p class="score-note">Limitaciones para estudiantes con discapacidades visuales o motoras. No cuenta con opciones accesibles universales.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>9. Reusabilidad</h4><span class="score-value">4/5</span></div>
+                    <div class="score-bar"><span style="width:80%"></span></div>
+                    <p class="score-note">Las actividades pueden compartirse y editarse para múltiples contextos educativos.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>10. Interoperabilidad</h4><span class="score-value">2/5</span></div>
+                    <div class="score-bar"><span style="width:40%"></span></div>
+                    <p class="score-note">No se integra formalmente con LMS ni cumple con estándares SCORM o LTI.</p>
+                  </div>
+                </div>
+
+                <div class="score-total">
+                  <span>Puntuación final</span>
+                  <strong>41 / 50 puntos</strong>
+                </div>
+
+                <div class="conclusion-box">
+                  <h4>Conclusiones de la evaluación</h4>
+                  <p>
+                    Liveworksheets es un recurso educativo digital sólido y pertinente para la enseñanza del inglés en
+                    secundaria. Destaca en motivación, usabilidad e interactividad, lo que lo convierte en una
+                    herramienta eficaz para la práctica autónoma y la retroalimentación inmediata. Sin embargo,
+                    presenta limitaciones técnicas en interoperabilidad y accesibilidad universal, lo que sugiere la
+                    necesidad de complementarlo con otros recursos o adaptaciones para garantizar inclusión y
+                    compatibilidad institucional.
+                  </p>
+                  <div class="eval-credits">
+                    <span><strong>Elaborado por:</strong> Niño Mogollón Reinel, Peñaloza Miranda Faiser y Vega García Denise</span>
+                    <span><strong>Revisado por:</strong> Jorge Eliecer Zabala Vargas</span>
+                  </div>
+                  <p class="score-note" style="margin-top: var(--space-3);">Modelo CODA adaptado por Dajer (2021).</p>
+                </div>
+              </div>
+
+              <!-- LW / LORI -->
+              <div class="tab-panel" id="lw-model-panel-lori" role="tabpanel" aria-labelledby="lw-model-tab-lori" hidden>
+                <div class="model-intro">
+                  <strong>LORI</strong> (Learning Object Review Instrument) es un marco integral que evalúa la calidad
+                  de los RED considerando aspectos pedagógicos y técnicos, a través de nueve criterios y una escala
+                  Likert de 1 a 5.
+                </div>
+
+                <div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>1. Calidad de los contenidos</h4><span class="score-value">4/5</span></div>
+                    <div class="score-bar"><span style="width:80%"></span></div>
+                    <p class="score-note">Veracidad, exactitud, presentación equilibrada de ideas y nivel adecuado de detalle.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>2. Adecuación de los objetivos de aprendizaje</h4><span class="score-value">5/5</span></div>
+                    <div class="score-bar"><span style="width:100%"></span></div>
+                    <p class="score-note">Coherencia entre objetivos, actividades, evaluaciones y perfil del alumnado.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>3. Feedback y adaptabilidad</h4><span class="score-value">5/5</span></div>
+                    <div class="score-bar"><span style="width:100%"></span></div>
+                    <p class="score-note">Contenido adaptativo o feedback dirigido en función de la respuesta de cada estudiante y su estilo de aprendizaje.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>4. Motivación</h4><span class="score-value">5/5</span></div>
+                    <div class="score-bar"><span style="width:100%"></span></div>
+                    <p class="score-note">Capacidad de motivar y generar interés en un grupo concreto de estudiantes.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>5. Diseño y presentación</h4><span class="score-value">5/5</span></div>
+                    <div class="score-bar"><span style="width:100%"></span></div>
+                    <p class="score-note">El diseño de la información audiovisual favorece el adecuado procesamiento de la información.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>6. Usabilidad</h4><span class="score-value">5/5</span></div>
+                    <div class="score-bar"><span style="width:100%"></span></div>
+                    <p class="score-note">Facilidad de navegación, interfaz predictiva y calidad de los recursos de ayuda de la interfaz.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>7. Accesibilidad</h4><span class="score-value">3/5</span></div>
+                    <div class="score-bar"><span style="width:60%"></span></div>
+                    <p class="score-note">El diseño de los controles y la presentación de la información está adaptada para personas en condición de discapacidad y dispositivos móviles.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>8. Reusabilidad</h4><span class="score-value">5/5</span></div>
+                    <div class="score-bar"><span style="width:100%"></span></div>
+                    <p class="score-note">Capacidad para usarse en distintos escenarios de aprendizaje y con estudiantes de distintos bagajes.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>9. Cumplimiento de estándares</h4><span class="score-value">2/5</span></div>
+                    <div class="score-bar"><span style="width:40%"></span></div>
+                    <p class="score-note">Adecuación a los estándares y especificaciones internacionales.</p>
+                  </div>
+                </div>
+
+                <div class="score-total">
+                  <span>Puntuación final</span>
+                  <strong>39 / 45 puntos</strong>
+                </div>
+
+                <div class="conclusion-box">
+                  <h4>Conclusiones de la evaluación</h4>
+                  <p>
+                    Liveworksheets es un recurso educativo digital muy pertinente para la enseñanza del inglés, con
+                    fortalezas en motivación, usabilidad y retroalimentación inmediata. Su diseño favorece la práctica
+                    autónoma y la interacción, lo que lo convierte en una herramienta valiosa para secundaria. Sin
+                    embargo, presenta limitaciones en accesibilidad universal y cumplimiento de estándares
+                    internacionales, lo que restringe su interoperabilidad institucional.
+                  </p>
+                  <div class="eval-credits">
+                    <span><strong>Elaborado por:</strong> Niño Mogollón Reinel, Peñaloza Miranda Faiser y Vega García Denise</span>
+                    <span><strong>Revisado por:</strong> Jorge Eliecer Zabala Vargas</span>
+                  </div>
+                  <p class="score-note" style="margin-top: var(--space-3);">Modelo LORI adaptado por Dájer (2021).</p>
+                </div>
+              </div>
+
+              <!-- LW / BOEHM -->
+              <div class="tab-panel" id="lw-model-panel-boehm" role="tabpanel" aria-labelledby="lw-model-tab-boehm" hidden>
+                <div class="model-intro">
+                  <strong>BOEHM</strong> organiza la evaluación en una estructura jerárquica de factores técnicos:
+                  utilidad, mantenibilidad, portabilidad, fiabilidad, eficiencia, usabilidad, capacidad de prueba y
+                  comprensión.
+                </div>
+
+                <div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>1. Usabilidad</h4><span class="score-value">5/5</span></div>
+                    <div class="score-bar"><span style="width:100%"></span></div>
+                    <p class="score-note">Puede aplicarse en múltiples áreas y niveles.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>2. Eficacia</h4><span class="score-value">4/5</span></div>
+                    <div class="score-bar"><span style="width:80%"></span></div>
+                    <p class="score-note">Las actividades cargan bien, pero puede haber lentitud con conexión débil.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>3. Facilidad de mantenimiento</h4><span class="score-value">4/5</span></div>
+                    <div class="score-bar"><span style="width:80%"></span></div>
+                    <p class="score-note">Las actividades pueden editarse o actualizarse fácilmente.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>4. Portabilidad</h4><span class="score-value">4/5</span></div>
+                    <div class="score-bar"><span style="width:80%"></span></div>
+                    <p class="score-note">Funciona bien en la mayoría de los navegadores y dispositivos móviles.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>5. Fiabilidad</h4><span class="score-value">4/5</span></div>
+                    <div class="score-bar"><span style="width:80%"></span></div>
+                    <p class="score-note">Estable, aunque algunos errores pueden depender del navegador.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>6. Facilidad de comprensión</h4><span class="score-value">5/5</span></div>
+                    <div class="score-bar"><span style="width:100%"></span></div>
+                    <p class="score-note">Interfaz amigable para docentes y estudiantes.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>7. Capacidad de recuperación</h4><span class="score-value">2/5</span></div>
+                    <div class="score-bar"><span style="width:40%"></span></div>
+                    <p class="score-note">No guarda progreso si se pierde la sesión o conexión.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>8. Facilidad de prueba</h4><span class="score-value">5/5</span></div>
+                    <div class="score-bar"><span style="width:100%"></span></div>
+                    <p class="score-note">Los docentes pueden previsualizar todas las actividades.</p>
+                  </div>
+                </div>
+
+                <div class="score-total">
+                  <span>Puntuación final</span>
+                  <strong>33 / 40 puntos</strong>
+                </div>
+
+                <div class="conclusion-box">
+                  <h4>Conclusiones de la evaluación</h4>
+                  <p>
+                    Liveworksheets es un recurso educativo digital fiable, usable y portable, con gran facilidad de
+                    comprensión y prueba, lo que lo convierte en una herramienta práctica para docentes y estudiantes.
+                    Sus principales debilidades se encuentran en la capacidad de recuperación (no guarda progreso en
+                    caso de pérdida de conexión) y en la dependencia de una conexión estable para mantener eficiencia.
+                    Aun así, se posiciona como un recurso técnicamente sólido y pedagógicamente útil para la enseñanza
+                    del inglés en secundaria.
+                  </p>
+                  <div class="eval-credits">
+                    <span><strong>Elaborado por:</strong> Niño Mogollón Reinel, Peñaloza Miranda Faiser y Vega García Denise</span>
+                    <span><strong>Revisado por:</strong> Jorge Eliecer Zabala Vargas</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ===================== KAHOOT ===================== -->
+          <div class="tab-panel" id="red-panel-kh" role="tabpanel" aria-labelledby="red-tab-kh" hidden>
+
+            <div class="eval-resource-summary">
+              <h2>Visiting Sophia's cousins. Kahoot</h2>
+              <dl>
+                <div>
+                  <dt>Grado de aplicación</dt>
+                  <dd>Séptimo grado</dd>
+                </div>
+                <div>
+                  <dt>Área de conocimiento</dt>
+                  <dd>Inglés</dd>
+                </div>
+                <div style="grid-column: 1 / -1;">
+                  <dt>Objetivos de aprendizaje</dt>
+                  <dd>
+                    Reforzar vocabulario y gramática mediante dinámicas competitivas; fomentar la motivación y
+                    participación activa; desarrollar habilidades comunicativas en inglés a través de interacción
+                    lúdica.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Repositorio</dt>
+                  <dd><a href="https://www.cambridgeenglish.org/educators-organisations/resources-for-teachers/kahoot/?utm_source=chatgpt.com" target="_blank" rel="noopener noreferrer">Cambridge English &#8599;</a></dd>
+                </div>
+                <div>
+                  <dt>URL del RED</dt>
+                  <dd><a href="https://create.kahoot.it/details/a2-visiting-sophias-cousins/428e86e3-6657-4a73-9c25-4a5c5abc500d" target="_blank" rel="noopener noreferrer">create.kahoot.it &#8599;</a></dd>
+                </div>
+              </dl>
+            </div>
+
+            <div role="tablist" aria-label="Modelo aplicado a Kahoot">
+              <div class="tabs-list">
+                <button class="tab" role="tab" id="kh-model-tab-coda" aria-controls="kh-model-panel-coda" aria-selected="true">CODA</button>
+                <button class="tab" role="tab" id="kh-model-tab-lori" aria-controls="kh-model-panel-lori" aria-selected="false" tabindex="-1">LORI</button>
+                <button class="tab" role="tab" id="kh-model-tab-boehm" aria-controls="kh-model-panel-boehm" aria-selected="false" tabindex="-1">BOEHM</button>
+              </div>
+
+              <!-- KH / CODA -->
+              <div class="tab-panel" id="kh-model-panel-coda" role="tabpanel" aria-labelledby="kh-model-tab-coda">
+                <div class="model-intro">
+                  <strong>CODA</strong> evalúa la calidad de los objetos de aprendizaje desde un enfoque pedagógico y
+                  práctico, considerando contenidos, didáctica, accesibilidad, interactividad y motivación.
+                </div>
+
+                <div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>1. Objetivos y coherencia didáctica</h4><span class="score-value">5/5</span></div>
+                    <div class="score-bar"><span style="width:100%"></span></div>
+                    <p class="score-note">Se alinea con objetivos de repaso, diagnóstico y evaluación formativa. Excelente coherencia didáctica.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>2. Calidad de los contenidos</h4><span class="score-value">4/5</span></div>
+                    <div class="score-bar"><span style="width:80%"></span></div>
+                    <p class="score-note">Muy buena calidad cuando los cuestionarios son bien diseñados. Algunos recursos pueden carecer de rigurosidad si son de autores externos.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>3. Capacidad de generar reflexión, crítica e innovación</h4><span class="score-value">4/5</span></div>
+                    <div class="score-bar"><span style="width:80%"></span></div>
+                    <p class="score-note">Favorece respuestas rápidas más que reflexión profunda. Puede usarse como punto de partida para el debate.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>4. Interactividad y adaptabilidad</h4><span class="score-value">4/5</span></div>
+                    <div class="score-bar"><span style="width:80%"></span></div>
+                    <p class="score-note">Interacción inmediata y motivadora. Adaptabilidad moderada según diseño del docente.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>5. Motivación</h4><span class="score-value">5/5</span></div>
+                    <div class="score-bar"><span style="width:100%"></span></div>
+                    <p class="score-note">Excelente nivel de motivación por su formato competitivo, dinámico y visual.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>6. Formato y diseño</h4><span class="score-value">5/5</span></div>
+                    <div class="score-bar"><span style="width:100%"></span></div>
+                    <p class="score-note">Diseño moderno, limpio, visualmente impactante. Compatible con múltiples dispositivos.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>7. Usabilidad</h4><span class="score-value">5/5</span></div>
+                    <div class="score-bar"><span style="width:100%"></span></div>
+                    <p class="score-note">Muy fácil de usar para estudiantes y docentes. Navegación fluida.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>8. Accesibilidad</h4><span class="score-value">3/5</span></div>
+                    <div class="score-bar"><span style="width:60%"></span></div>
+                    <p class="score-note">No cuenta con características específicas de accesibilidad universal. Limitaciones para estudiantes con discapacidad.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>9. Reusabilidad</h4><span class="score-value">5/5</span></div>
+                    <div class="score-bar"><span style="width:100%"></span></div>
+                    <p class="score-note">Los quizzes pueden reutilizarse y editarse para distintos contextos. Biblioteca pública amplia.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>10. Interoperabilidad</h4><span class="score-value">2/5</span></div>
+                    <div class="score-bar"><span style="width:40%"></span></div>
+                    <p class="score-note">No integra con LMS ni cumple con estándares técnicos SCORM o similares. Funciona de forma independiente.</p>
+                  </div>
+                </div>
+
+                <div class="score-total">
+                  <span>Puntuación final</span>
+                  <strong>44 / 50 puntos</strong>
+                </div>
+
+                <div class="conclusion-box">
+                  <h4>Conclusiones de la evaluación</h4>
+                  <p>
+                    Kahoot es un recurso educativo digital altamente motivador y eficaz para la interacción grupal,
+                    con fortalezas en objetivos didácticos, formato, diseño y usabilidad. Su principal debilidad
+                    radica en la falta de accesibilidad universal y de interoperabilidad técnica, lo que limita su
+                    integración institucional. Aun así, es una herramienta muy valiosa para dinamizar clases de
+                    inglés, reforzar vocabulario y gramática, y fomentar la participación activa de los estudiantes.
+                  </p>
+                  <div class="eval-credits">
+                    <span><strong>Elaborado por:</strong> Niño Mogollón Reinel, Peñaloza Miranda Faiser y Vega García Denise</span>
+                    <span><strong>Revisado por:</strong> Jorge Eliecer Zabala Vargas</span>
+                  </div>
+                  <p class="score-note" style="margin-top: var(--space-3);">Modelo CODA adaptado por Dajer (2021).</p>
+                </div>
+              </div>
+
+              <!-- KH / LORI -->
+              <div class="tab-panel" id="kh-model-panel-lori" role="tabpanel" aria-labelledby="kh-model-tab-lori" hidden>
+                <div class="model-intro">
+                  <strong>LORI</strong> (Learning Object Review Instrument) es un marco integral que evalúa la calidad
+                  de los RED considerando aspectos pedagógicos y técnicos, a través de nueve criterios y una escala
+                  Likert de 1 a 5.
+                </div>
+
+                <div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>1. Calidad de los contenidos</h4><span class="score-value">5/5</span></div>
+                    <div class="score-bar"><span style="width:100%"></span></div>
+                    <p class="score-note">Veracidad, exactitud, presentación equilibrada de ideas y nivel adecuado de detalle.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>2. Adecuación de los objetivos de aprendizaje</h4><span class="score-value">5/5</span></div>
+                    <div class="score-bar"><span style="width:100%"></span></div>
+                    <p class="score-note">Coherencia entre objetivos, actividades, evaluaciones y perfil del alumnado.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>3. Feedback y adaptabilidad</h4><span class="score-value">5/5</span></div>
+                    <div class="score-bar"><span style="width:100%"></span></div>
+                    <p class="score-note">Contenido adaptativo o feedback dirigido en función de la respuesta de cada estudiante y su estilo de aprendizaje.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>4. Motivación</h4><span class="score-value">5/5</span></div>
+                    <div class="score-bar"><span style="width:100%"></span></div>
+                    <p class="score-note">Capacidad de motivar y generar interés en un grupo concreto de estudiantes.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>5. Diseño y presentación</h4><span class="score-value">5/5</span></div>
+                    <div class="score-bar"><span style="width:100%"></span></div>
+                    <p class="score-note">El diseño de la información audiovisual favorece el adecuado procesamiento de la información.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>6. Usabilidad</h4><span class="score-value">5/5</span></div>
+                    <div class="score-bar"><span style="width:100%"></span></div>
+                    <p class="score-note">Facilidad de navegación, interfaz predictiva y calidad de los recursos de ayuda de la interfaz.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>7. Accesibilidad</h4><span class="score-value">5/5</span></div>
+                    <div class="score-bar"><span style="width:100%"></span></div>
+                    <p class="score-note">El diseño de los controles y la presentación de la información está adaptada para personas en condición de discapacidad y dispositivos móviles.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>8. Reusabilidad</h4><span class="score-value">5/5</span></div>
+                    <div class="score-bar"><span style="width:100%"></span></div>
+                    <p class="score-note">Capacidad para usarse en distintos escenarios de aprendizaje y con estudiantes de distintos bagajes.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>9. Cumplimiento de estándares</h4><span class="score-value">4/5</span></div>
+                    <div class="score-bar"><span style="width:80%"></span></div>
+                    <p class="score-note">Adecuación a los estándares y especificaciones internacionales.</p>
+                  </div>
+                </div>
+
+                <div class="score-total">
+                  <span>Puntuación final</span>
+                  <strong>34 / 45 puntos</strong>
+                </div>
+
+                <div class="conclusion-box">
+                  <h4>Conclusiones de la evaluación</h4>
+                  <p>
+                    Kahoot es un recurso educativo digital muy potente en motivación, diseño y usabilidad, lo que lo
+                    convierte en una herramienta ideal para dinamizar clases y fomentar la participación activa. Sin
+                    embargo, presenta limitaciones en accesibilidad universal, adaptabilidad personalizada y
+                    cumplimiento de estándares internacionales, lo que restringe su integración institucional y su
+                    uso inclusivo. Aun así, es altamente recomendable como complemento para reforzar vocabulario,
+                    gramática y comprensión en inglés mediante dinámicas lúdicas y colaborativas.
+                  </p>
+                  <div class="eval-credits">
+                    <span><strong>Elaborado por:</strong> Niño Mogollón Reinel, Peñaloza Miranda Faiser y Vega García Denise</span>
+                    <span><strong>Revisado por:</strong> Jorge Eliecer Zabala Vargas</span>
+                  </div>
+                  <p class="score-note" style="margin-top: var(--space-3);">Modelo LORI adaptado por Dájer (2021).</p>
+                </div>
+              </div>
+
+              <!-- KH / BOEHM -->
+              <div class="tab-panel" id="kh-model-panel-boehm" role="tabpanel" aria-labelledby="kh-model-tab-boehm" hidden>
+                <div class="model-intro">
+                  <strong>BOEHM</strong> organiza la evaluación en una estructura jerárquica de factores técnicos:
+                  utilidad, mantenibilidad, portabilidad, fiabilidad, eficiencia, usabilidad, capacidad de prueba y
+                  comprensión.
+                </div>
+
+                <div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>1. Usabilidad</h4><span class="score-value">5/5</span></div>
+                    <div class="score-bar"><span style="width:100%"></span></div>
+                    <p class="score-note">Altamente útil para repasar y evaluar contenidos en tiempo real.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>2. Eficacia</h4><span class="score-value">5/5</span></div>
+                    <div class="score-bar"><span style="width:100%"></span></div>
+                    <p class="score-note">Plataforma rápida y estable en diversos dispositivos.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>3. Facilidad de mantenimiento</h4><span class="score-value">4/5</span></div>
+                    <div class="score-bar"><span style="width:80%"></span></div>
+                    <p class="score-note">Las actividades se actualizan fácilmente; la plataforma se mantiene sola.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>4. Portabilidad</h4><span class="score-value">5/5</span></div>
+                    <div class="score-bar"><span style="width:100%"></span></div>
+                    <p class="score-note">Disponible en web y app; adaptable a cualquier dispositivo.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>5. Fiabilidad</h4><span class="score-value">5/5</span></div>
+                    <div class="score-bar"><span style="width:100%"></span></div>
+                    <p class="score-note">Sistema robusto; con pocas incidencias técnicas.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>6. Facilidad de comprensión</h4><span class="score-value">5/5</span></div>
+                    <div class="score-bar"><span style="width:100%"></span></div>
+                    <p class="score-note">Interfaz clara e intuitiva; incluso niños pequeños pueden usarla.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>7. Capacidad de recuperación</h4><span class="score-value">2/5</span></div>
+                    <div class="score-bar"><span style="width:40%"></span></div>
+                    <p class="score-note">No guarda avances si se interrumpe o se pierde la conexión.</p>
+                  </div>
+                  <div class="score-item">
+                    <div class="score-head"><h4>8. Facilidad de prueba</h4><span class="score-value">5/5</span></div>
+                    <div class="score-bar"><span style="width:100%"></span></div>
+                    <p class="score-note">El docente puede previsualizar y ensayar las actividades.</p>
+                  </div>
+                </div>
+
+                <div class="score-total">
+                  <span>Puntuación final</span>
+                  <strong>36 / 40 puntos</strong>
+                </div>
+
+                <div class="conclusion-box">
+                  <h4>Conclusiones de la evaluación</h4>
+                  <p>
+                    Kahoot es un recurso educativo digital muy sólido en términos técnicos y de usabilidad,
+                    destacando en eficiencia, fiabilidad, portabilidad y facilidad de comprensión. Su principal
+                    debilidad es la capacidad de recuperación, ya que no guarda avances si se pierde la conexión, lo
+                    que puede afectar la continuidad del aprendizaje. Aun así, se posiciona como una herramienta
+                    robusta, estable y altamente motivadora, ideal para dinamizar clases de inglés y fomentar la
+                    participación activa mediante dinámicas competitivas y colaborativas.
+                  </p>
+                  <div class="eval-credits">
+                    <span><strong>Elaborado por:</strong> Niño Mogollón Reinel, Peñaloza Miranda Faiser y Vega García Denise</span>
+                    <span><strong>Revisado por:</strong> Jorge Eliecer Zabala Vargas</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Evaluación de RED</h3>
+        <p style="font-size: var(--fs-sm); color: rgba(255,255,255,0.75); max-width: 40ch;">
+          Sitio educativo sobre modelos de evaluación de Recursos Educativos Digitales, desarrollado como Entregable 1
+          de la Especialización en Aplicación de TIC en la Enseñanza, Universidad de Santander.
+        </p>
+      </div>
+      <div>
+        <h3>Navegación</h3>
+        <ul role="list">
+          <li><a href="recursos.html">Recursos</a></li>
+          <li><a href="modelos.html">Modelos</a></li>
+          <li><a href="evaluacion.html">Evaluación</a></li>
+          <li><a href="comparativo.html">Comparativo</a></li>
+          <li><a href="conclusiones.html">Conclusiones</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Créditos</h3>
+        <ul role="list">
+          <li>Niño Mogollón Reinel</li>
+          <li>Peñaloza Miranda Faiser</li>
+          <li>Vega García Denise</li>
+          <li>Revisado por: Jorge Eliecer Zabala Vargas</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; <span data-current-year></span> Universidad de Santander — Especialización en Aplicación de TIC en la Enseñanza
+    </div>
+  </footer>
+
+  <button class="back-to-top" data-back-to-top aria-label="Volver arriba">&uarr;</button>
+
+  <script src="../js/navigation.js" defer></script>
+  <script src="../js/accordion.js" defer></script>
+  <script src="../js/tabs.js" defer></script>
+  <script src="../js/animations.js" defer></script>
+  <script src="../js/main.js" defer></script>
+</body>
+</html>

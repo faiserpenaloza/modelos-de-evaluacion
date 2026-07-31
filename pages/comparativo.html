@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Comparativo y Selección del Modelo | Evaluación de RED</title>
+  <meta
+    name="description"
+    content="Cuadro comparativo de los modelos CODA, LORI y BOEHM, y justificación de la selección del modelo LORI como el más pertinente."
+  />
+  <link rel="stylesheet" href="../css/reset.css" />
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/layout.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a class="nav-brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">
+          Evaluación de RED
+          <small>Universidad de Santander</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú de navegación">
+        <span class="bar"></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links" data-nav-links role="list">
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="recursos.html">Recursos</a></li>
+        <li><a href="modelos.html">Modelos</a></li>
+        <li><a href="evaluacion.html">Evaluación</a></li>
+        <li><a href="comparativo.html">Comparativo</a></li>
+        <li><a href="conclusiones.html">Conclusiones</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Ruta de navegación">
+          <a href="../index.html">Inicio</a>
+          <span class="sep">/</span>
+          <span aria-current="page">Comparativo y selección</span>
+        </nav>
+        <span class="eyebrow hero-eyebrow">Análisis comparativo</span>
+        <h1>Comparativo de los modelos de evaluación</h1>
+        <p>
+          Con el objetivo de determinar las fortalezas y debilidades de los modelos de evaluación aplicados, se
+          presenta un análisis comparativo sustentado en la experiencia obtenida durante la valoración de
+          Liveworksheets y Kahoot.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="comparativo-heading">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <span class="eyebrow">Tabla 15</span>
+          <h2 id="comparativo-heading">Comparación entre los modelos CODA, LORI y BOEHM</h2>
+        </div>
+
+        <div class="compare-grid" data-reveal>
+          <article class="card compare-card">
+            <h3><span class="badge badge-primary">CODA</span></h3>
+            <h4>Ventajas</h4>
+            <ul class="list-pro" role="list">
+              <li>Se centra en contenidos, didáctica y accesibilidad, favoreciendo un enfoque inclusivo.</li>
+              <li>Integra criterios de reflexión e innovación, enriqueciendo la evaluación pedagógica.</li>
+              <li>Adecuado para recursos usados directamente en el aula, con enfoque práctico.</li>
+            </ul>
+            <h4>Desventajas</h4>
+            <ul class="list-con" role="list">
+              <li>Requiere formación pedagógica y tecnológica sólida para aplicar con rigor.</li>
+              <li>Algunos criterios pueden solaparse, dificultando la puntuación clara.</li>
+              <li>No aborda en detalle aspectos técnicos como rendimiento o mantenimiento.</li>
+            </ul>
+            <h4>Análisis de aplicación en RED</h4>
+            <p>
+              CODA resulta especialmente útil en contextos escolares de idiomas, donde la coherencia didáctica y la
+              accesibilidad son prioritarias. Permite valorar si un recurso digital realmente apoya la comprensión y
+              práctica autónoma, aunque su alcance técnico es limitado.
+            </p>
+          </article>
+
+          <article class="card compare-card">
+            <h3><span class="badge badge-accent">LORI</span></h3>
+            <h4>Ventajas</h4>
+            <ul class="list-pro" role="list">
+              <li>Equilibra lo pedagógico y lo técnico.</li>
+              <li>Incorpora dimensiones clave como motivación, usabilidad, accesibilidad y reusabilidad.</li>
+              <li>Favorece la reflexión docente vinculando el recurso con objetivos de aprendizaje.</li>
+            </ul>
+            <h4>Desventajas</h4>
+            <ul class="list-con" role="list">
+              <li>Algunos criterios pueden resultar subjetivos si el evaluador carece de experiencia.</li>
+              <li>No profundiza en aspectos técnicos como interoperabilidad o mantenimiento.</li>
+              <li>Limitado para software educativo complejo.</li>
+            </ul>
+            <h4>Análisis de aplicación en RED</h4>
+            <p>
+              LORI es idóneo para evaluar plataformas interactivas como Kahoot, ya que permite analizar la motivación
+              y la experiencia del estudiante. Su carácter colaborativo fortalece la discusión crítica entre
+              docentes, aunque no cubre con detalle la sostenibilidad técnica del recurso.
+            </p>
+          </article>
+
+          <article class="card compare-card">
+            <h3><span class="badge">BOEHM</span></h3>
+            <h4>Ventajas</h4>
+            <ul class="list-pro" role="list">
+              <li>Estructura jerárquica clara (alto, intermedio, primitivo).</li>
+              <li>Cobertura amplia de factores técnicos: fiabilidad, eficiencia, usabilidad, mantenibilidad y portabilidad.</li>
+              <li>Reconocido académicamente en ingeniería de software.</li>
+              <li>Permite reevaluar recursos desde distintos puntos de vista.</li>
+            </ul>
+            <h4>Desventajas</h4>
+            <ul class="list-con" role="list">
+              <li>Complejo y demandante en tiempo y recursos.</li>
+              <li>Algunos criterios están desactualizados frente a necesidades digitales actuales.</li>
+              <li>Funciona mejor en proyectos grandes que en recursos simples.</li>
+              <li>La dependencia de métricas puede generar subjetividad.</li>
+            </ul>
+            <h4>Análisis de aplicación en RED</h4>
+            <p>
+              BOEHM aporta una visión técnica robusta para evaluar plataformas educativas de gran escala (Moodle,
+              sistemas adaptativos). Sin embargo, puede resultar poco práctico para apps o recursos sencillos de
+              idiomas. Su valor radica en garantizar sostenibilidad y rendimiento, más que en la experiencia
+              pedagógica inmediata.
+            </p>
+          </article>
+        </div>
+
+        <p class="score-note" style="margin-top: var(--space-5);">
+          Nota. La elaboración de la estructura y organización de esta tabla contó con el apoyo de ChatGPT (OpenAI,
+          2026) como recurso de asistencia para la presentación de la información. No obstante, el análisis
+          comparativo, la interpretación de los resultados y las conclusiones son responsabilidad exclusiva de los
+          autores, quienes las desarrollaron a partir de la aplicación de los modelos de evaluación a los recursos
+          educativos digitales seleccionados.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--tight" aria-labelledby="seleccion-heading">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <span class="eyebrow">Decisión</span>
+          <h2 id="seleccion-heading">Selección del modelo de evaluación</h2>
+        </div>
+
+        <div class="callout callout--highlight" data-reveal>
+          <div class="callout-icon" aria-hidden="true">&#9733;</div>
+          <div>
+            <h3>LORI fue seleccionado como el modelo más pertinente</h3>
+            <p>
+              Aunque CODA ofreció un enfoque sólido en la coherencia didáctica y BOEHM aportó una mirada técnica
+              sobre fiabilidad y mantenimiento, ambos resultaron insuficientes para capturar la complejidad
+              pedagógica y motivacional que caracteriza el uso de recursos digitales en la enseñanza de idiomas.
+            </p>
+            <p style="margin-top: var(--space-3);">
+              El modelo LORI fue seleccionado como el más adecuado, ya que permite una evaluación integral que
+              combina dimensiones pedagógicas y técnicas, con especial atención a la motivación, la usabilidad, la
+              accesibilidad y la reusabilidad — dimensiones esenciales en contextos institucionales donde los
+              recursos digitales se emplean para promover el aprendizaje activo, la interacción y la autonomía del
+              estudiante. Además, su carácter colaborativo favorece la discusión crítica entre docentes,
+              enriqueciendo la valoración y asegurando que los recursos se vinculen de manera coherente con los
+              objetivos de aprendizaje (Nesbit et al., 2009).
+            </p>
+            <p style="margin-top: var(--space-3);">
+              La aplicación de LORI a los recursos seleccionados permitió reconocer no solo su calidad técnica, sino
+              también su potencial para estimular la participación y la reflexión en el aula. Este enfoque integral
+              ofrece una base más sólida para la selección de recursos educativos digitales que contribuyan al
+              mejoramiento de las prácticas pedagógicas mediadas por TIC.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Evaluación de RED</h3>
+        <p style="font-size: var(--fs-sm); color: rgba(255,255,255,0.75); max-width: 40ch;">
+          Sitio educativo sobre modelos de evaluación de Recursos Educativos Digitales, desarrollado como Entregable 1
+          de la Especialización en Aplicación de TIC en la Enseñanza, Universidad de Santander.
+        </p>
+      </div>
+      <div>
+        <h3>Navegación</h3>
+        <ul role="list">
+          <li><a href="recursos.html">Recursos</a></li>
+          <li><a href="modelos.html">Modelos</a></li>
+          <li><a href="evaluacion.html">Evaluación</a></li>
+          <li><a href="comparativo.html">Comparativo</a></li>
+          <li><a href="conclusiones.html">Conclusiones</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Créditos</h3>
+        <ul role="list">
+          <li>Niño Mogollón Reinel</li>
+          <li>Peñaloza Miranda Faiser</li>
+          <li>Vega García Denise</li>
+          <li>Revisado por: Jorge Eliecer Zabala Vargas</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; <span data-current-year></span> Universidad de Santander — Especialización en Aplicación de TIC en la Enseñanza
+    </div>
+  </footer>
+
+  <button class="back-to-top" data-back-to-top aria-label="Volver arriba">&uarr;</button>
+
+  <script src="../js/navigation.js" defer></script>
+  <script src="../js/accordion.js" defer></script>
+  <script src="../js/tabs.js" defer></script>
+  <script src="../js/animations.js" defer></script>
+  <script src="../js/main.js" defer></script>
+</body>
+</html>
