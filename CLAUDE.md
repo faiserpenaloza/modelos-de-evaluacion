@@ -45,6 +45,7 @@ red-evaluacion-web/
 │   ├── modelos.html
 │   ├── recursos.html
 │   ├── evaluacion.html
+│   ├── rediseno.html        (Entregable 2 — ver CLAUDE_MIRED_UPDATE.md)
 │   ├── comparativo.html
 │   └── conclusiones.html
 │
