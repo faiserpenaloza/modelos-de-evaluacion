@@ -46,6 +46,7 @@ red-evaluacion-web/
 │   ├── recursos.html
 │   ├── evaluacion.html
 │   ├── rediseno.html        (Entregable 2 — ver CLAUDE_MIRED_UPDATE.md)
+│   ├── aplicacion-mired.html (Aplicación de MIERED a los RED — Entregable 2)
 │   ├── comparativo.html
 │   └── conclusiones.html
 │

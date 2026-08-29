@@ -1,6 +1,6 @@
 # Modelos de Evaluación de Recursos Educativos Digitales
 
-Sitio web educativo institucional que presenta el entregable académico **"Modelos de Evaluación de Recursos Educativos Digitales"** (Universidad de Santander, 2026), aplicado a los recursos Liveworksheets y Kahoot mediante los modelos CODA, LORI y BOEHM. Incluye además el rediseño propio del modelo **MIERED** (Entregable 2).
+Sitio web educativo institucional que presenta el entregable académico **"Modelos de Evaluación de Recursos Educativos Digitales"** (Universidad de Santander, 2026), aplicado a los recursos Liveworksheets y Kahoot mediante los modelos CODA, LORI y BOEHM. Incluye además el rediseño propio del modelo **MIERED** (Entregable 2), con su propia aplicación a ambos RED.
 
 Construido en HTML5, CSS3 y JavaScript Vanilla, sin frameworks ni librerías externas. Pensado para publicarse en GitHub Pages y embeberse posteriormente en Google Sites.
 
@@ -12,8 +12,9 @@ red-evaluacion-web/
 ├── pages/
 │   ├── recursos.html       Fichas técnicas de los RED (Liveworksheets, Kahoot)
 │   ├── modelos.html        Fichas técnicas de los 6 modelos de evaluación
-│   ├── evaluacion.html     Aplicación de CODA/LORI/BOEHM/MIERED a cada RED
+│   ├── evaluacion.html     Aplicación de CODA/LORI/BOEHM a cada RED (Entregable 1)
 │   ├── rediseno.html       Ficha completa del modelo MIERED (Entregable 2)
+│   ├── aplicacion-mired.html  Aplicación de MIERED a cada RED (Entregable 2)
 │   ├── comparativo.html    Comparativo de modelos y selección de LORI
 │   └── conclusiones.html   Conclusiones y referencias
 ├── css/                    Hojas de estilo (variables, reset, layout, componentes, páginas)
