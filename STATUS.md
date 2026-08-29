@@ -1,7 +1,7 @@
 # STATUS.md — Estado del proyecto
 
 ## Última actualización
-2026-08-26
+2026-08-28
 
 ## Etapa actual
 Etapa 6 completada (desarrollo de todos los módulos/páginas del Entregable 1). Pendiente etapa 7 (optimización), 8 (pruebas), 9 (publicación en GitHub Pages) y 10 (integración en Google Sites) — ver CLAUDE.md sección 4.
@@ -46,6 +46,7 @@ Incorporación del rediseño MIERED (Entregable 2) completa — ver `CLAUDE_MIRE
 - [ ] Integración del sitio publicado en Google Sites (iframe/URL)
 
 ## Decisiones tomadas
+- **Ajuste de menú y título (2026-08-28):** el menú principal (nav sticky) de las 7 páginas se simplificó a 5 ítems: Inicio, Modelos de evaluación (→ `pages/modelos.html`), Rediseño (→ `pages/rediseno.html`), Aplicación (→ `pages/evaluacion.html`), Referencias (→ `pages/conclusiones.html`); los enlaces directos a "Recursos" y "Comparativo" se quitaron del menú (las páginas siguen existiendo). Además, en `pages/evaluacion.html` el `<h1>` y la meta description, que databan de antes de la Etapa E del rediseño MIERED, decían "Aplicación de CODA, LORI y BOEHM" sin mencionar MIERED pese a que la sub-tab de MIERED ya estaba agregada en Liveworksheets y Kahoot desde esa etapa; se actualizaron a "CODA, LORI, BOEHM y MIERED" para reflejar el contenido real de la página. Ningún dato de la rúbrica ni contenido nuevo fue agregado, solo texto de encabezado ya cubierto por `CLAUDE_MIRED_UPDATE.md` §7.
 - **Fuente del rediseño MIERED (2026-08-26):** la fuente de MIERED es un documento distinto al PDF del Entregable 1 — `docs/entregable-2-rediseno-mired.docx`, transcrito literalmente en `CLAUDE_MIRED_UPDATE.md` §7 — y ambas fuentes conviven sin mezclarse: todo el contenido ya construido (CODA/LORI/McCall/Galvis/FURPS/BOEHM y la selección de LORI) sigue viniendo exclusivamente del PDF y no se modifica; todo el contenido nuevo de MIERED viene exclusivamente de la transcripción del `.docx` (ver `CLAUDE_MIRED_UPDATE.md` §0).
 - Se desarrolló todo el sitio en HTML5/CSS3/JS vanilla, sin frameworks, con un único conjunto de componentes reutilizables (cards, acordeón, tabs, callouts, badges, barras de puntuación, timeline) definidos en `css/components.css`.
 - Paleta institucional azul (`--color-primary-*`) con acento teal (`--color-accent-*`), tipografía de sistema (sin dependencias externas de fuentes) para mantener el sitio 100% autocontenido.
