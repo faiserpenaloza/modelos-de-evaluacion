@@ -195,6 +195,11 @@
   margin-bottom: var(--space-2);
 }
 
+.eval-note {
+  margin-top: var(--space-4);
+  color: var(--color-ink-500);
+}
+
 .eval-credits {
   display: flex;
   flex-wrap: wrap;
